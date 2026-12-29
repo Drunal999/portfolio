@@ -343,10 +343,10 @@
         </div>
       </div>
       <div class="links rv d2">
-        <a class="pri" href="https://autivex.pages.dev/#try" target="_blank" rel="noopener">Try Autiva's live demos</a>
+        <a class="pri" href="https://autivex.in/#try" target="_blank" rel="noopener">Try Autiva's live demos</a>
         <a href="https://drive.google.com/file/d/1RxoO5HP1OjOX1vNcbpk97iYnW2uLog2U/view" target="_blank" rel="noopener">MiniLedger video · 2 min</a>
         <a href="https://github.com/Drunal999/miniledger" target="_blank" rel="noopener">MiniLedger code</a>
-        <a href="https://github.com/Drunal999/ask-your-data" target="_blank" rel="noopener">Ask Your Data code</a>
+        <a href="https://spendcut.vercel.app" target="_blank" rel="noopener">Try Spendcut live</a>
       </div>
     </div>
   </section>
@@ -356,7 +356,7 @@
       <div class="copy rv">
         <p class="eyebrow">About</p>
         <h2>I build<br>whole products</h2>
-        <p>I'm a third-year B.Tech CSE student at Jain University in Bengaluru. With my co-founder Aditya I'm building Autiva, AI agents that handle the daily work of small businesses like cafes, clinics and coaching centres. I'm also a co-founder of Cinoz, a social app for cafes. I work on every layer, from the Postgres schema and the API to the web and mobile screens.</p>
+        <p>I'm a third-year B.Tech CSE student at Jain University in Bengaluru. With my co-founder Aditya I'm building Autiva, AI agents that handle the daily work of small businesses like cafes, clinics and coaching centres. I'm also the only developer of Cinoz, a social app for cafes that's live on the App Store. I work on every layer, from the Postgres schema and the API to the web and mobile screens.</p>
         <p>I wrote my first Python program at 17. Now I learn a new tool by building something real with it, often with an AI coding agent next to me. I spend my own time on the parts agents get wrong, like reviewing, testing and measuring. If I say something got faster, there's a number behind it.</p>
       </div>
       <div class="rv d2">
@@ -379,7 +379,7 @@
         <p class="eyebrow">Experience</p>
         <h2>Autiva</h2>
         <p class="role" style="font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin:14px 0 0;max-width:none">Founder &amp; Technical Lead · Aug 2026 - present · Team of 2</p>
-        <p>Autiva builds AI agents for small businesses in India, like cafes, clinics, salons, shops, coaching centres and CA firms. They answer enquiries, post on Instagram, send fee and payment reminders and follow up with leads. Nothing goes out in the owner's name until they approve it on their phone. I own the part that records what each agent does, and the dashboard where people check and approve it. <a href="https://autivex.pages.dev" target="_blank" rel="noopener">See the live site</a>.</p>
+        <p>Autiva builds AI agents for small businesses in India, like cafes, clinics, salons, shops, coaching centres and CA firms. They answer enquiries, post on Instagram, send fee and payment reminders and follow up with leads. Nothing goes out in the owner's name until they approve it on their phone. I own the part that records what each agent does, and the dashboard where people check and approve it. <a href="https://autivex.in" target="_blank" rel="noopener">See the live site</a>.</p>
         <ul class="bullets">
           <li>Built the backend that records every AI agent run in PostgreSQL (TypeScript, Prisma), with a Next.js dashboard that shows each step</li>
           <li>Added an approval step that holds risky AI actions until a person OKs it</li>
@@ -417,6 +417,19 @@
 
       <div class="grid2 two" style="margin-top:clamp(32px,5vw,58px)">
         <article class="panel card rv">
+          <span class="num">Dec 2026</span>
+          <h3>Spendcut</h3>
+          <p class="role">TypeScript · Next.js · Zod · Claude API · Supabase</p>
+          <p>A free tool that shows a team which cheaper LLM, prompt caching and batch pricing would cut their bill, and by how much.</p>
+          <ul>
+            <li>Prices a workload across 17 models from 6 providers, applying each discount in a fixed order so no saving is counted twice</li>
+            <li>Scans a public GitHub repo in the browser and suggests the one-line change for each overpaying model call</li>
+            <li>Claude reads a plain-English description into a form through a Zod schema; if anything fails, you fill in the form yourself</li>
+            <li><a href="https://spendcut.vercel.app" target="_blank" rel="noopener">Live</a> · <a href="https://github.com/Drunal999/spendcut" target="_blank" rel="noopener">Code</a></li>
+          </ul>
+        </article>
+
+        <article class="panel card rv d1">
           <span class="num">Oct 2026 · 2 days</span>
           <h3>MiniLedger</h3>
           <p class="role">TypeScript · Hono · Zod · PostgreSQL · Expo</p>
@@ -429,25 +442,13 @@
           </ul>
         </article>
 
-        <article class="panel card rv d1">
-          <span class="num">Project</span>
-          <h3>Ask Your Data</h3>
-          <p class="role">Python · SQL · Claude API</p>
-          <p>Ask a database questions in plain English. The tricky part is stopping the model from making up numbers.</p>
-          <ul>
-            <li>The LLM returns a JSON plan built from approved metrics and never writes SQL</li>
-            <li>TF-IDF search hands it only the glossary entries it needs</li>
-            <li>Simple rules take over if the LLM fails, with 7 pytest tests around the checks</li>
-            <li><a href="https://github.com/Drunal999/ask-your-data" target="_blank" rel="noopener">Code</a></li>
-          </ul>
-        </article>
-
         <article class="panel card rv d2">
           <span class="num">Sep 2026 - present</span>
           <h3>Cinoz</h3>
-          <p class="role">Co-founder · React Native · Expo · Next.js</p>
-          <p>A social app where cafes post what's on and people meet at a table. We're a team of four and haven't launched yet. I work on the web app, the Android app and the database, and I run our outreach to cafe owners.</p>
+          <p class="role">Sole developer · React Native · Expo · Next.js</p>
+          <p>A social app where cafes post what's on and people meet at a table. We're a team of four and I'm the only developer: the iOS app, the Android app, the web app and the database.</p>
           <ul>
+            <li>Launched the iOS app on the App Store, listed under my name as developer</li>
             <li>Built the Android app from scratch in React Native and Expo</li>
             <li>Messaging, live notification counts, and an event flow where cafes approve events</li>
             <li>Phone and Google sign-in, plus tests proving no user can read another user's messages</li>
@@ -469,7 +470,7 @@
           <ul>
             <li>Today the city is the marketplace on our live site, where each building is a team of agents</li>
             <li>The background of this page is a simpler version of it</li>
-            <li><a href="https://autivex.pages.dev/#city" target="_blank" rel="noopener">See the city</a></li>
+            <li><a href="https://autivex.in/#city" target="_blank" rel="noopener">See the city</a></li>
           </ul>
         </article>
       </div>
